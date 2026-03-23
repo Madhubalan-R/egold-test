@@ -1,0 +1,219 @@
+.appbanner {
+    width: 100%;
+    min-height: 500px;
+    background: linear-gradient(135deg, #D48821 0%, #E5A344 50%, #D48821 100%);
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content {
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    gap: 100px;
+}
+
+.banner-left {
+    flex: 1;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.MobileScreen {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    border-radius: 8%;
+}
+
+.download-text {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #FDE68A;
+    text-transform: uppercase;
+}
+
+.banner-title {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    max-width: 1400px;
+    color: #654100;
+}
+
+.title-underline {
+    width: 140px;
+    height: 1.5px;
+    background: #FDE68A;
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+.banner-subtitle {
+    font-size: 20px;
+    line-height: 1.5;
+    max-width: 480px;
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 0.9);
+    margin-left: 0;
+}
+.paymentIcons {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 390px;
+}
+.paymentIcons img {
+    width: 50px;
+    height: 47px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+.available-on {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.available-on p {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 0px;
+    color: #654100;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.download-options {
+    display: flex;
+    gap: 30px;
+    margin-top: 5px;
+}
+
+.download-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.store-btn {
+    width: 180px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.store-btn .playstore {
+    width: 200px;
+    height: 65px;
+    margin-top: 10px;
+}
+
+.store-btn .appstore {
+    width: 200px;
+    height: 70px;
+    margin-top: 10px;
+}
+
+.store-btn:hover {
+    transform: translateY(-3px);
+}
+
+.banner-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-placeholder {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 1024px) {
+
+    .appbanner,
+    .appbanner * {
+        box-sizing: border-box;
+    }
+
+    .banner-content {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .banner-left {
+        max-width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .paymentIcons {
+        justify-content: center;
+    }
+
+    .available-on {
+        align-items: center;
+    }
+
+    .store-btn .playstore {
+        width: 150px;
+        height: 50px;
+    }
+
+    .store-btn .appstore {
+        width: 150px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .banner-title {
+        font-size: 26px;
+    }
+
+    .download-options {
+        gap: 20px;
+    }
+
+    .download-column {
+        gap: 20px;
+    }
+
+    .qr-box {
+        width: 100px;
+        height: 100px;
+    }
+
+    .store-btn {
+        width: 130px;
+        height: 40px;
+    }
+}
